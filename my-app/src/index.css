@@ -1,0 +1,222 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Island+Moments&family=Kaushan+Script&family=Poppins:ital,wght@0,500;1,100&display=swap');
+
+*{
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+   font-family: "Inter", sans-serif;
+}
+
+body { 
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  background: linear-gradient(#E8F4FF,#D0E8FF);
+}
+
+.chatbot-popup{
+  width: 360px;
+  overflow: hidden;
+  background: #FFF;
+  border-radius: 12px;
+  box-shadow: 0 0 128px 0 rgba(0,0,0,0.1),
+              0 32px 64px -48px rgba(0,0,0,0.5);
+  display: flex;
+  flex-direction: column;
+}
+
+.chatbot-popup .chat-header{
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  justify-content: space-between;
+  background: #0066CC;
+}
+
+.chat-header .header-info{
+  display: flex;
+  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  flex: 1;
+}
+.header-info svg {
+  height: 35px;
+  width: 35px;
+  padding: 5px;
+  border-radius: 50%;
+  background: #FFF;
+  fill:#0066CC;
+  flex-shrink: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.header-info .logo-text{
+  color: #FFF;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.2;
+}
+
+.chat-header button{
+  height : 40px;
+  width: 40px;
+  border: none;
+  outline: none;
+  color: #FFF;
+  cursor: pointer;
+  font-size: 1.9em;
+  padding-top: 2px;
+  border-radius: 50%;
+  margin-right: -10px;
+  background:none;
+  transition: 0.3s ease;
+}
+
+.chat-header button:hover{
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.toggle-btn {
+  display: flex !important;
+  align-items: center !important;
+  justify-content: center !important;
+}
+
+.toggle-btn.open {
+  transform: rotate(0deg);
+}
+
+.toggle-btn.closed {
+  transform: rotate(180deg);
+}
+
+.chat-body{
+  height: 350px;
+  overflow-y: auto;
+  padding: 18px 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.chat-body .message {
+  display: flex;
+  gap: 10px;
+  align-items: flex-end;
+  margin-bottom: 8px;
+}
+
+.chat-body .bot-message svg{
+  height: 32px;
+  width: 32px;
+  padding: 4px;
+  border-radius: 50%;
+  background: #E8F4FF;
+  fill:#0066CC;
+  flex-shrink: 0;
+}
+
+.chat-body .message .message-text{
+  padding: 10px 14px;
+  max-width: 80%;
+  word-wrap: break-word;
+  white-space: normal;
+  font-size: 0.9rem;
+  line-height: 1.4;
+  border-radius: 12px;
+}
+
+.chat-body .bot-message .message-text{
+  background: #E8F4FF;
+  color: #003366;
+  border-radius: 12px 12px 12px 3px;
+  text-align: left;
+}
+
+.chat-body .user-message{
+  flex-direction: row;
+  justify-content: flex-end;
+  margin-bottom: 8px;
+}
+
+.chat-body .user-message .message-text{
+  background: #0066CC;
+  color: #FFF;
+  border-radius: 12px 12px 3px 12px;
+  text-align: right;
+} 
+
+.chat-footer{
+  display: flex;
+  padding: 12px 16px;
+  align-items: center;
+  gap: 8px;
+  background: #FFF;
+  border-top: 1px solid #E0E0E0;
+  z-index: 10;
+}
+
+.chat-form {
+  display: flex;
+  width: 100%;
+  gap: 8px;
+  align-items: center;
+}
+
+.chat-form .message-input {
+  flex: 1;
+  padding: 8px 12px;
+  border: 1px solid #E0E0E0;
+  border-radius: 18px;
+  font-size: 0.9rem;
+  outline: none;
+  transition: 0.2s ease;
+}
+
+.chat-form .message-input:focus {
+  border-color: #0066CC;
+  box-shadow: 0 0 8px rgba(0, 102, 204, 0.2);
+}
+
+.send-btn {
+  height: 42px;
+  width: 42px;
+  border: none;
+  outline: none;
+  color: #FFF;
+  cursor: pointer;
+  font-size: 1.8em;
+  font-weight: 600;
+  border-radius: 50%;
+  background: #0066CC;
+  transition: 0.3s ease;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  animation: slideIn 0.3s ease-in-out;
+  box-shadow: 0 2px 8px rgba(0, 102, 204, 0.3);
+}
+
+.send-btn:hover {
+  background: #0052A3;
+  transform: scale(1.1);
+  box-shadow: 0 4px 12px rgba(0, 102, 204, 0.5);
+}
+
+@keyframes slideIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
